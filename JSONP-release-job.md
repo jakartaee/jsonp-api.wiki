@@ -162,3 +162,4 @@ mvn -U -C -s /opt/public/hipp/homes/genie.jsonp/.m2/settings-deploy-ossrh.xml \
 
 - https://ci.eclipse.org/jsonp/job/json-p-release-plugin - job with maven release plugin
 - https://ci.eclipse.org/jsonp/job/json-p-release - job without maven release plugin, uses versions-maven-plugin and git
+***(Needs login to Eclipse.org account to see them)***
