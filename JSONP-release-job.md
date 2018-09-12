@@ -104,7 +104,7 @@ If remote repository tag or branch with the same version number exists it means 
 ```
 echo '-[ Prepare branch ]-------------------------------------------------------------'
 GIT_ORIGIN=`git remote`
-if [ -n `git branch -r | grep "${GIT_ORIGIN}/${RELEASE_VERSION}"` ]; then
+if [[ -n `git branch -r | grep "${GIT_ORIGIN}/${RELEASE_VERSION}"` ]]; then
   if [ "${OVERWRITE}" = 'true' ]; then
     echo "${GIT_ORIGIN}/${RELEASE_VERSION} branch already exists, deleting"
     git push --delete origin "${RELEASE_VERSION}" && true
@@ -118,7 +118,7 @@ git branch --delete "${RELEASE_VERSION}" && true
 git checkout -b ${RELEASE_VERSION}
  
 echo '-[ Release tag cleanup ]--------------------------------------------------------'
-if [ -n `git tag | grep "${RELEASE_TAG}"` ]; then
+if [[ -n `git tag | grep "${RELEASE_TAG}"` ]]; then
   if [ "${OVERWRITE}" = 'true' ]; then
     echo "${RELEASE_TAG} tag already exists, deleting"
     git push --delete origin "${RELEASE_TAG}" && true
@@ -217,7 +217,7 @@ fi
 
 echo '-[ Prepare branch ]-------------------------------------------------------------'
 GIT_ORIGIN=`git remote`
-if [ -n `git branch -r | grep "${GIT_ORIGIN}/${RELEASE_VERSION}"` ]; then
+if [[ -n `git branch -r | grep "${GIT_ORIGIN}/${RELEASE_VERSION}"` ]]; then
   if [ "${OVERWRITE}" = 'true' ]; then
     echo "${GIT_ORIGIN}/${RELEASE_VERSION} branch already exists, deleting"
     git push --delete origin "${RELEASE_VERSION}" && true
@@ -231,7 +231,7 @@ git branch --delete "${RELEASE_VERSION}" && true
 git checkout -b ${RELEASE_VERSION}
 
 echo '-[ Release tag cleanup ]--------------------------------------------------------'
-if [ -n `git tag | grep "${RELEASE_TAG}"` ]; then
+if [[ -n `git tag | grep "${RELEASE_TAG}"` ]]; then
   if [ "${OVERWRITE}" = 'true' ]; then
     echo "${RELEASE_TAG} tag already exists, deleting"
     git push --delete origin "${RELEASE_TAG}" && true
