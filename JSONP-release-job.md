@@ -26,6 +26,8 @@ You can use this shortcut: https://bugs.eclipse.org/bugs/enter_bug.cgi?product=C
 
 You can put all the requests in a single bug to reduce bureaucracy as much as possible.
 
+Sample: https://bugs.eclipse.org/bugs/show_bug.cgi?id=538637
+
 # Release Job
 
 ## Job Execution Environment
